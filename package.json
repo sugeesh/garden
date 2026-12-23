@@ -52,7 +52,7 @@
     "lightningcss": "^1.33.0",
     "micromorph": "^0.4.5",
     "minimatch": "^11.0.19",
-    "preact": "^11.3.0",
+    "preact": "^10.29.8",
     "preact-render-to-string": "^6.8.4",
     "pretty-bytes": "^7.2.0",
     "pretty-time": "^1.1.0",

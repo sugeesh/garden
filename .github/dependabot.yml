@@ -9,6 +9,10 @@ updates:
         applies-to: "version-updates"
         patterns:
           - "*"
+    ignore:
+      # @quartz-community/utils only supports preact 10; remove once it supports 11
+      - dependency-name: "preact"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
