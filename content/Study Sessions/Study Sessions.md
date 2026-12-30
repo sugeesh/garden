@@ -32,3 +32,7 @@ We’re not approaching this as experts with all the answers. We’re creating a
 05/10/2026 [[AI Study Sessions — Session Ten]]
 09/10/2026 [[AI Study Sessions — Session Eleven]]
 13/10/2026 [[AI Study Sessions — Session Twelve]]
+03/11/2026 [[AI Study Sessions — Session Thirteen]]
+10/11/2026 [[AI Study Sessions — Session Fourteen]]
+01/12/2026 [[AI Study Sessions — Session Fifteen]]
+30/12/2026 [[AI Study Sessions — Session Sixteen]]
